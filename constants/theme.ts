@@ -1,0 +1,17 @@
+export const theme = {
+  navy:       '#0f172a',
+  navyLight:  '#1e293b',
+  navyMuted:  '#475569',
+  gold:       '#c9a84c',
+  goldLight:  '#e2c46e',
+  goldMuted:  '#f8f4e8',
+  goldBorder: '#e8d9a0',
+  cream:      '#f8f7f4',
+  creamCard:  '#f2f1ee',
+  white:      '#ffffff',
+  textPrimary:'#0f172a',
+  textMuted:  '#64748b',
+  border:     '#e2e8f0',
+  error:      '#e11d48',
+  success:    '#16a34a',
+} as const;
